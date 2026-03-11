@@ -1,4 +1,4 @@
-# sneaker_shop_app
+# sneaker shop
 
 A new Flutter project.
 
